@@ -12,8 +12,6 @@ Agent 2 (8%): $8
 
 Agent 3 (5%): $5
 
-____________________
-
 Broker (after Client/Agents cuts) gets: $11
 
 ***
