@@ -2,9 +2,9 @@
 
 _Example Commission Total: $100_
 
-Company (50%): $50
+Company/Broker (50%): $50
 
-Broker after Client/Agents cuts gets: $11
+Broker (after Client/Agents cuts) gets: $11
 
 Client (10%): $10
 
